@@ -1,0 +1,132 @@
+Last login: Mon May  4 15:02:47 on ttys001
+rubenmunoz@mac ~ % cd ~/Downloads/Algorithm_Workbench_Assignment
+rubenmunoz@mac Algorithm_Workbench_Assignment % g++ main.cpp -o workbench
+rubenmunoz@mac Algorithm_Workbench_Assignment % ./workbench
+
+*************** Algorithm Workbench ***************
+Type a number to choose an action:
+1- Create a new dataset
+2- Display current dataset
+3- Perform Linear Search
+4- Perform Binary Search
+5- Sort using Selection Sort
+6- Sort using Insertion Sort
+7- Restore original dataset
+0- Exit
+Choice: 1
+
+Enter dataset size (1-100): 8
+Choose input method:
+1- Manual
+2- Random
+Choice: 1
+Enter value 1: 10
+Enter value 2: 30
+Enter value 3: 40
+Enter value 4: 60
+Enter value 5: 70
+Enter value 6: 80
+Enter value 7: 90
+Enter value 8: 20
+
+Great! A new dataset has been created.
+Dataset ID: 81103
+Size: 8
+Sorted: No
+Values: 10 30 40 60 70 80 90 20 
+
+Press Enter to return to Main Menu!
+
+*************** Algorithm Workbench ***************
+Type a number to choose an action:
+1- Create a new dataset
+2- Display current dataset
+3- Perform Linear Search
+4- Perform Binary Search
+5- Sort using Selection Sort
+6- Sort using Insertion Sort
+7- Restore original dataset
+0- Exit
+Choice: 3
+
+Enter target value: 30
+
+------ Linear Search Report ------
+Target: 30
+Found: Yes
+Index: 1
+Comparisons: 2
+Theoretical Complexity:
+Best Case: O(1)
+Average Case: O(n)
+Worst Case: O(n)
+----------------------------------
+
+Press Enter to return to Main Menu!
+
+*************** Algorithm Workbench ***************
+Type a number to choose an action:
+1- Create a new dataset
+2- Display current dataset
+3- Perform Linear Search
+4- Perform Binary Search
+5- Sort using Selection Sort
+6- Sort using Insertion Sort
+7- Restore original dataset
+0- Exit
+Choice: 5
+
+Before Selection Sort:
+10 30 40 60 70 80 90 20 
+After Selection Sort:
+10 20 30 40 60 70 80 90 
+Comparisons: 28
+Swaps: 6
+Theoretical Complexity:
+Time Complexity: O(n^2)
+Auxiliary Space: O(1)
+
+Press Enter to return to Main Menu!
+
+*************** Algorithm Workbench ***************
+Type a number to choose an action:
+1- Create a new dataset
+2- Display current dataset
+3- Perform Linear Search
+4- Perform Binary Search
+5- Sort using Selection Sort
+6- Sort using Insertion Sort
+7- Restore original dataset
+0- Exit
+Choice: 4
+
+Enter target value: 70
+
+------ Binary Search Report ------
+Target: 70
+Found: Yes
+Index: 5
+Comparisons: 2
+Theoretical Complexity:
+Best Case: O(1)
+Average Case: O(log n)
+Worst Case: O(log n)
+----------------------------------
+
+Press Enter to return to Main Menu!
+
+*************** Algorithm Workbench ***************
+Type a number to choose an action:
+1- Create a new dataset
+2- Display current dataset
+3- Perform Linear Search
+4- Perform Binary Search
+5- Sort using Selection Sort
+6- Sort using Insertion Sort
+7- Restore original dataset
+0- Exit
+Choice: 0
+
+Thank you for using the Algorithm Workbench!
+Goodbye!
+rubenmunoz@mac Algorithm_Workbench_Assignment % 
